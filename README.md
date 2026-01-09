@@ -5,8 +5,8 @@ I’m a second-year CSE student specializing in AI & ML, with a strong interest 
 I enjoy learning new technologies and applying them to build simple, practical solutions.
 
 Currently Learning
-• Python programming
-• Exploring prompt engineering and problem-solving concepts
+  • Python programming
+  • Exploring prompt engineering and problem-solving concepts
 <!--
 **shreyatiwari13/shreyatiwari13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
